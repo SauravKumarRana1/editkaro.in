@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EditKaro.in</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LIVE CRYSTAL BUBBLES BACKGROUND -->
+<div class="bubble-layer">
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+  <div class="bubble"></div>
+</div>
+
+<header class="header">
+  <div class="container nav-area">
+    <div class="logo">EditKaro<span class="dot">.in</span></div>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+    <nav class="nav" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#settings">Settings</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home" class="home">
+  <img src="home.gif" class="bg-gif" alt="EditKaro GIF">
+  <div class="container home-content">
+    <h1>We Create Videos That Build Brands.</h1>
+    <p>Shorts, Reels, Cinematic Edits, Ads & More.</p>
+    <a href="#work" class="home-btn">See Work</a>
+  </div>
+</section>
+
+<!-- WORK SECTION -->
+<section id="work" class="work container">
+  <h2 class="section-title">Portfolio</h2>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="short">Short Form</button>
+    <button class="filter" data-filter="long">Long Form</button>
+    <button class="filter" data-filter="gaming">Gaming</button>
+    <button class="filter" data-filter="anime">Anime</button>
+    <button class="filter" data-filter="ads">Ads</button>
+    <button class="filter" data-filter="football">Football</button>
+    <button class="filter" data-filter="ecom">E-Commerce</button>
+    <button class="filter" data-filter="doc">Documentary</button>
+  </div>
+
+  <div class="grid">
+
+    <div class="card" data-category="secom" data-video="anime.mp4">
+      <div class="thumb"><video muted loop controls><source src="ec.mp4"></video></div>
+      <h3>Ad — E-Commerce</h3>
+    </div>
+
+    <div class="card" data-category="doc long" data-video="videos/sample2.mp4">
+      <div class="thumb"><video muted loop controls><source src="doc.mp4"></video></div>
+      <h3>Documentary Style Edit</h3>
+    </div> 
+
+     <div class="card" data-category="anime" data-video="videos/sample2.mp4">
+      <div class="thumb"><video muted loop controls><source src="anime.mp4"></video></div>
+      <h3>Anime Edit</h3>
+    </div>
+
+    <div class="card" data-category="gaming" data-video="videos/sample3.mp4">
+      <div class="thumb"><video muted loop controls><source src="game.mp4"></video></div>
+      <h3>Gaming Montage</h3>
+    </div>
+
+    <div class="card" data-category="football" data-video="videos/sample4.mp4">
+      <div class="thumb"><video muted loop controls><source src="foot.mp4"></video></div>
+      <h3>Football Highlight Edit</h3>
+    </div>
+    <div class="card" data-category="short" data-video="videos/sample2.mp4">
+      <div class="thumb"><video muted loop controls><source src="ad.mp4"></video></div>
+      <h3>ads Edit</h3>
+    </div>
+<div class="card" data-category="short" data-video="videos/sample2.mp4">
+      <div class="thumb"><video muted loop controls><source src="sh.mp4"></video></div>
+      <h3>Shorts Edit</h3>
+    </div>
+
+
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about container">
+  <h2 class="section-title">About Us</h2>
+  <p>
+EditKaro.in is a modern, creative, and performance-driven video editing agency built to empower creators, brands, and businesses with high-quality visual storytelling.
+<br>
+⭐ About Me <br>
+
+Hi, I’m Saurav Kumar Rana, the creator and editor behind EditKaro.in.
+
+<br>I’m a passionate video editor, visual designer, and creative storyteller. <br>
+---
+<br>⭐ What We Offer at EditKaro.in <br>
+
+🎬 Short-Form Edits <br>
+
+Reels, Shorts, TikTok, Promo Videos <br>
+
+📺 Long-Form YouTube Editing <br>
+
+Vlogs, documentaries, cinematic edits <br>
+
+🎮 Gaming Edits <br>
+
+Montages, sync transitions, velocity edits <br>
+
+⚽ Sports / Football Edits <br>
+
+Action-based highlights, energetic cuts <br>
+
+👾 Anime / AMV Edits <br>
+
+Beat sync, FX editing, fast-paced motion work <br>
+
+🎨 Color Grading <br> 
+
+Cinematic LUTs, clean tones, mood-based grading <br>
+
+🛍 E-commerce Ads <br>
+
+Product promos, branding edits, conversion-focused videos </p>
+</section>
+
+<!-- CONTACT PAGE -->
+<section id="contact" class="contact-container">
+  <h2 class="section-title">Contact Us</h2>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button class="btn" type="submit">Submit</button>
+  </form>
+</section>
+
+<!-- SETTINGS PAGE -->
+<section id="settings" class="settings-container">
+  <h2 class="section-title" style="text-align: center;">Settings</h2>
+
+  <div class="toggle-box">
+    <p style="text-align: center;">Theme Mode:</p>
+    <label class="switch">
+      <input type="checkbox" id="modeToggle" style="position: relative;">
+      <span class="slider"></span>
+    </label>
+
+  </div>
+  
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-content">
+    <span id="closeBtn">✕</span>
+    <video id="lightbox-video" controls autoplay></video>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
